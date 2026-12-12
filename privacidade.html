@@ -58,14 +58,15 @@
   <div class="cabeca">
     <div class="rotulo">Privacidade</div>
     <h1>Política de Privacidade</h1>
-    <p class="data">Última atualização: 1 de dezembro de 2026</p>
+    <p class="data">Última atualização: 9 de dezembro de 2026</p>
   </div>
 </div>
 
 <main>
   <div class="resumo">
     <strong>Resumo:</strong> o AcordeOn não coleta, não envia e não vende nenhum dado seu.
-    Suas músicas, pastas e configurações ficam guardadas apenas no seu aparelho.
+    Suas músicas, pastas e configurações ficam guardadas no seu aparelho e, se a sincronização estiver ligada,
+    no seu próprio iCloud, ao qual nós não temos acesso.
   </div>
 
   <h2>1. Quem somos</h2>
@@ -74,7 +75,9 @@
 
   <h2>2. Dados que coletamos</h2>
   <p>Nenhum. O aplicativo não possui cadastro, login, anúncios, ferramentas de análise
-  (analytics) nem rastreamento de qualquer tipo, e não envia seus dados a servidores próprios ou de terceiros.</p>
+  (analytics) nem rastreamento de qualquer tipo, e não envia seus dados a servidores próprios ou de terceiros.
+  A única exceção é a cópia no iCloud da sua própria conta, quando a sincronização está ligada (veja abaixo),
+  à qual nós não temos acesso.</p>
   <ul>
     <li><strong>Atualizações:</strong> ao abrir, o app consulta o serviço que distribui as atualizações do AcordeOn (Expo)
     para saber se há correções disponíveis. Vão apenas informações técnicas, como a versão do app e o sistema do aparelho:
@@ -83,13 +86,22 @@
 
   <h2>3. Onde ficam as suas informações</h2>
   <p>Tudo o que você cria no app (músicas, cifras, tablaturas, comentários, pastas, tags, ritmos, gravações de áudio,
-  tons salvos e preferências) é armazenado localmente no seu aparelho. Se você desinstalar o aplicativo, esses dados
-  são apagados pelo sistema, a menos que você tenha exportado um backup.</p>
+  tons salvos e preferências) é armazenado localmente no seu aparelho.</p>
+  <ul>
+    <li><strong>Sincronização pelo iCloud:</strong> se o aparelho tiver uma conta do iCloud, o app guarda uma cópia das suas
+    músicas, pastas, tags e ritmos no banco de dados privado do iCloud da sua própria conta Apple, para que apareçam nos seus
+    outros aparelhos. Esses dados ficam na sua conta, sob as regras de privacidade da Apple, e nem o desenvolvedor nem ninguém
+    mais tem acesso a eles. Gravações de áudio e preferências de cada aparelho não vão para o iCloud. Você pode desligar a
+    sincronização e apagar a cópia do iCloud em Ajustes → iCloud.</li>
+  </ul>
+  <p>Se você desinstalar o aplicativo, os dados do aparelho são apagados pelo sistema. Com a sincronização ligada, a cópia do
+  iCloud continua na sua conta e volta ao instalar o app de novo; sem ela, só um backup exportado traz as músicas de volta.</p>
 
   <h2>4. Arquivos, links e compartilhamento</h2>
   <ul>
-    <li><strong>Importação de arquivos:</strong> o app só acessa um arquivo (.txt, .docx ou um backup, inclusive de outros
-    apps de cifras) quando você o escolhe no seletor do sistema. O conteúdo é lido no próprio aparelho.</li>
+    <li><strong>Importação de arquivos:</strong> o app só acessa um arquivo (.txt, .docx, PDF ou um backup, inclusive de outros
+    apps de cifras) quando você o escolhe no seletor do sistema. O conteúdo é lido no próprio aparelho, inclusive o
+    reconhecimento do texto de PDFs escaneados, feito pelo próprio iPhone, sem internet.</li>
     <li><strong>Importação de links:</strong> ao usar "De um link", o app acessa diretamente o endereço que você informou
     para ler a página, como um navegador faria. Essa página pode registrar o acesso conforme as políticas do próprio site.
     Nenhuma informação sua é enviada ao AcordeOn.</li>
@@ -103,10 +115,15 @@
   </ul>
 
   <h2>5. Permissões do aparelho</h2>
-  <p><strong>Microfone:</strong> o app só pede acesso quando você toca em "Gravar" numa música. O áudio é gravado e guardado
-  apenas no seu aparelho, não é enviado a lugar nenhum e pode ser apagado a qualquer momento. Você pode negar ou revogar a
-  permissão nos ajustes do sistema; o restante do app continua funcionando.</p>
-  <p>O AcordeOn não solicita acesso à câmera, à localização, às fotos ou aos contatos. Se uma versão futura precisar de outra
+  <ul>
+    <li><strong>Microfone:</strong> o app só pede acesso quando você toca em "Gravar" numa música. O áudio é gravado e guardado
+    apenas no seu aparelho, não é enviado a lugar nenhum e pode ser apagado a qualquer momento. Você pode negar ou revogar a
+    permissão nos ajustes do sistema; o restante do app continua funcionando.</li>
+    <li><strong>Fotos:</strong> ao usar "De uma foto", o seletor de fotos do sistema abre e o app recebe só as imagens que você
+    escolher, sem acesso ao restante da sua galeria. O texto da imagem é reconhecido no próprio aparelho e a imagem não é
+    guardada nem enviada.</li>
+  </ul>
+  <p>O AcordeOn não solicita acesso à câmera, à localização ou aos contatos. Se uma versão futura precisar de outra
   permissão, esta política será atualizada antes.</p>
 
   <h2>6. Crianças</h2>
